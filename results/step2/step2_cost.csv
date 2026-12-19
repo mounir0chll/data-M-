@@ -1,0 +1,13 @@
+Modèle,Stratégie,n Train,Temps fit (s),Temps predict (s)
+Random Forest,Aucun,558466.0,100.57,0.21
+Random Forest,Combinaison +20% / -20%,483258.0,86.35,0.19
+Random Forest,SMOTE +20%,576709.0,97.16,0.17
+Random Forest,Undersampling -20%,465015.0,91.99,0.18
+SVM,Aucun,8000.0,1.07,4.09
+SVM,Combinaison +20% / -20%,8000.0,0.54,2.84
+SVM,SMOTE +20%,8000.0,0.55,2.9
+SVM,Undersampling -20%,8000.0,1.32,3.46
+kNN,Aucun,20000.0,0.11,1.82
+kNN,Combinaison +20% / -20%,20000.0,0.06,1.29
+kNN,SMOTE +20%,20000.0,0.04,1.25
+kNN,Undersampling -20%,20000.0,0.06,1.48

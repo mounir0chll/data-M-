@@ -1,0 +1,207 @@
+{
+  "split_date": "2023-09-01",
+  "class_names": [
+    "Froide",
+    "Modérée",
+    "Chaude"
+  ],
+  "class_inner_edges_kelvin": [
+    287.1119689941406,
+    300.6763610839844
+  ],
+  "class_percentages_train": {
+    "Froide": 16.332596791926456,
+    "Modérée": 43.53801305719596,
+    "Chaude": 40.12939015087758
+  },
+  "class_percentages_test": {
+    "Froide": 16.155716764348266,
+    "Modérée": 45.94723827479268,
+    "Chaude": 37.89704496085905
+  },
+  "baseline_accuracy_test": {
+    "majority_class": 0.45947238274792684,
+    "persistence": 0.7026927333087422
+  },
+  "features_prescribed_by_subject": [
+    "d2m",
+    "slhf",
+    "ssr",
+    "str",
+    "sshf",
+    "ro",
+    "e",
+    "u10",
+    "v10",
+    "sp",
+    "tp",
+    "month",
+    "year"
+  ],
+  "features_extracted_kept": [
+    "month_sin",
+    "month_cos",
+    "wind_speed",
+    "net_radiation"
+  ],
+  "features_final_model_input": [
+    "d2m",
+    "slhf",
+    "ssr",
+    "str",
+    "sshf",
+    "ro",
+    "e",
+    "u10",
+    "v10",
+    "sp",
+    "tp",
+    "month",
+    "year",
+    "month_sin",
+    "month_cos",
+    "wind_speed",
+    "net_radiation"
+  ],
+  "features_reduced_proposal": [
+    "d2m",
+    "ssr",
+    "str",
+    "ro",
+    "e",
+    "u10",
+    "v10",
+    "sp",
+    "month",
+    "year"
+  ],
+  "redundant_features_detected": {
+    "slhf": "redondante avec e (|Spearman| = 1.000) ; |ρ| avec la cible 0.134 vs 0.134",
+    "tp": "redondante avec ro (|Spearman| = 0.980) ; |ρ| avec la cible 0.230 vs 0.232",
+    "sshf": "redondante avec ssr (|Spearman| = 0.956) ; |ρ| avec la cible 0.726 vs 0.818"
+  },
+  "transformations": {
+    "d2m": "identity",
+    "slhf": "yeo-johnson",
+    "ssr": "identity",
+    "str": "identity",
+    "sshf": "identity",
+    "ro": "yeo-johnson",
+    "e": "yeo-johnson",
+    "u10": "identity",
+    "v10": "identity",
+    "sp": "identity",
+    "tp": "yeo-johnson"
+  },
+  "clip_bounds_after_transform": {
+    "d2m": [
+      252.25115966796875,
+      296.438232421875
+    ],
+    "slhf": [
+      -3.1645695524526682,
+      3.2486379872934057
+    ],
+    "ssr": [
+      -5907265.5,
+      34366377.0
+    ],
+    "str": [
+      -20773417.25,
+      227925.0
+    ],
+    "sshf": [
+      -12667094.1875,
+      5740620.75
+    ],
+    "ro": [
+      -2.0764020529857197,
+      2.340316371779573
+    ],
+    "e": [
+      -3.2487073983504042,
+      3.1646162249810876
+    ],
+    "u10": [
+      -8.81920075416565,
+      6.750135898590088
+    ],
+    "v10": [
+      -5.22679328918457,
+      4.249955654144287
+    ],
+    "sp": [
+      80701.5078125,
+      110215.025390625
+    ],
+    "tp": [
+      -2.1215633567557624,
+      2.336258481282237
+    ]
+  },
+  "ecmwf_fix": "impute",
+  "ecmwf_window": [
+    "2022-09-01",
+    "2024-02-01"
+  ],
+  "scaler": {
+    "type": "StandardScaler",
+    "features": [
+      "d2m",
+      "slhf",
+      "ssr",
+      "str",
+      "sshf",
+      "ro",
+      "e",
+      "u10",
+      "v10",
+      "sp",
+      "tp",
+      "month",
+      "year",
+      "month_sin",
+      "month_cos",
+      "wind_speed",
+      "net_radiation"
+    ],
+    "center": [
+      274.42746507898255,
+      -0.018091021263773002,
+      14325788.384498341,
+      -10178014.72885234,
+      -3595924.7378736567,
+      0.15264310995220096,
+      0.018085552525955347,
+      -1.0208450308174084,
+      -0.5163159879411415,
+      95180.8472727637,
+      0.12063689145386548,
+      6.330097087378641,
+      2018.8058252427184,
+      0.03137913405406674,
+      -0.018116751493052884,
+      1.9065498265504974,
+      4146641.526782293
+    ],
+    "scale": [
+      4.8251693775054285,
+      0.6650364894781317,
+      3675707.460282064,
+      1982298.9658632504,
+      1882768.2462323548,
+      0.382412157663611,
+      0.6650519271188776,
+      1.6082289850762517,
+      1.0450160213702742,
+      3357.4323164390094,
+      0.35804155982978747,
+      3.4314036571839233,
+      2.4851334766254225,
+      0.7046901201804928,
+      0.7085894211610545,
+      1.1629031135269898,
+      2437517.0161752086
+    ]
+  }
+}

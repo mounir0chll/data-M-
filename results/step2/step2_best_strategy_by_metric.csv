@@ -1,0 +1,4 @@
+Modèle,Accuracy,Balanced accuracy,F1 macro,G-mean,MCC,ROC-AUC macro,Rappel Froide,Erreur ordinale moyenne (min)
+kNN,SMOTE +20%,Combinaison +20% / -20%,SMOTE +20%,Combinaison +20% / -20%,SMOTE +20%,Aucun,Combinaison +20% / -20%,SMOTE +20%
+SVM,SMOTE +20%,Combinaison +20% / -20%,Combinaison +20% / -20%,Combinaison +20% / -20%,SMOTE +20%,Combinaison +20% / -20%,Combinaison +20% / -20%,SMOTE +20%
+Random Forest,Aucun,Combinaison +20% / -20%,Aucun,Combinaison +20% / -20%,Aucun,Combinaison +20% / -20%,Combinaison +20% / -20%,Aucun

@@ -1,0 +1,8 @@
+Contrôle,Nb lignes,% lignes,Traitement
+tp < 0,0,0.0,borné à 0 (valeurs négatives)
+ro < 0,0,0.0,borné à 0 (valeurs négatives)
+e > 0 (condensation),0,0.0,conservé (physiquement possible)
+sp hors [50 000 ; 110 000] Pa,0,0.0,alerte seulement
+t2m hors [200 ; 340] K,0,0.0,alerte seulement
+d2m > t2m,0,0.0,alerte seulement
+|u10| ou |v10| > 40 m/s,0,0.0,alerte seulement
