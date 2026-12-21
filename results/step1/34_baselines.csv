@@ -1,3 +1,0 @@
-,Accuracy sur le Test,Principe
-Classe majoritaire,0.45947238274792684,toujours prédire « Modérée » (classe majoritaire du Train)
-Persistance,0.7026927333087422,la classe du mois suivant est celle de t2m du mois courant (non disponible comme feature)

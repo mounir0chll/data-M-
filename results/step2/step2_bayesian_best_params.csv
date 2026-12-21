@@ -1,3 +1,0 @@
-Modèle,Meilleurs paramètres,F1 macro validation,Temps (s)
-kNN,"{'n_neighbors': 4, 'weights': 'uniform', 'p': 1, 'leaf_size': 34}",0.8553106120750922,83.50329756736755
-SVM,"{'C': 96.82695822279459, 'gamma': 0.0014288190283048268}",0.8729752059515729,298.2031686306
