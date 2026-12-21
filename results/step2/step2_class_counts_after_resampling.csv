@@ -1,0 +1,5 @@
+Stratégie,Froide,Modérée,Chaude,Total après,Lignes créées,Lignes supprimées,% créé (vs classe minoritaire),% supprimé (vs classes majoritaires),% créé (vs Train total),% supprimé (vs Train total),Part Froide (%),Part Modérée (%),Part Chaude (%),Temps (s)
+Aucun,91212,243145,224109,558466,0,0,0.0,0.0,0.0,0.0,16.3,43.5,40.1,0.05
+Undersampling -20%,91212,194516,179287,465015,0,93451,0.0,20.0,0.0,16.73,19.6,41.8,38.6,0.33
+SMOTE +20%,109455,243145,224109,576709,18243,0,20.0,0.0,3.27,0.0,19.0,42.2,38.9,6.95
+Combinaison +20% / -20%,109455,194516,179287,483258,18243,93451,20.0,20.0,3.27,16.73,22.6,40.3,37.1,4.58

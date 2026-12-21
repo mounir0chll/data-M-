@@ -1,0 +1,7 @@
+Candidate,|Spearman| avec la cible,Max |Spearman| avec les 13 features,Feature la plus proche,Décision
+month_sin,0.0604084267944072,0.7843898543376127,month,conservée
+month_cos,0.8882000279439131,0.8742594112805122,ssr,conservée
+wind_speed,0.1405269146499188,0.673135705136005,u10,conservée
+net_radiation,0.653283035665901,0.9396493936393104,sshf,conservée
+latitude,0.30592796247684007,0.5088377305077607,ro,"exclue (identifie le lieu, hors définition du sujet)"
+longitude,0.07275573667775832,0.18611287119803976,sp,"exclue (identifie le lieu, hors définition du sujet)"

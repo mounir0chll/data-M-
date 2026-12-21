@@ -1,0 +1,109 @@
+Stratégie,Modèle,Classe réelle,Classe prédite,Effectif
+Aucun,kNN,Froide,Froide,2143
+Aucun,kNN,Froide,Modérée,1088
+Aucun,kNN,Froide,Chaude,0
+Aucun,kNN,Modérée,Froide,708
+Aucun,kNN,Modérée,Modérée,7806
+Aucun,kNN,Modérée,Chaude,676
+Aucun,kNN,Chaude,Froide,0
+Aucun,kNN,Chaude,Modérée,1035
+Aucun,kNN,Chaude,Chaude,6544
+Undersampling -20%,kNN,Froide,Froide,2248
+Undersampling -20%,kNN,Froide,Modérée,983
+Undersampling -20%,kNN,Froide,Chaude,0
+Undersampling -20%,kNN,Modérée,Froide,718
+Undersampling -20%,kNN,Modérée,Modérée,7760
+Undersampling -20%,kNN,Modérée,Chaude,712
+Undersampling -20%,kNN,Chaude,Froide,0
+Undersampling -20%,kNN,Chaude,Modérée,1090
+Undersampling -20%,kNN,Chaude,Chaude,6489
+SMOTE +20%,kNN,Froide,Froide,2250
+SMOTE +20%,kNN,Froide,Modérée,981
+SMOTE +20%,kNN,Froide,Chaude,0
+SMOTE +20%,kNN,Modérée,Froide,760
+SMOTE +20%,kNN,Modérée,Modérée,7711
+SMOTE +20%,kNN,Modérée,Chaude,719
+SMOTE +20%,kNN,Chaude,Froide,0
+SMOTE +20%,kNN,Chaude,Modérée,1000
+SMOTE +20%,kNN,Chaude,Chaude,6579
+Combinaison +20% / -20%,kNN,Froide,Froide,2312
+Combinaison +20% / -20%,kNN,Froide,Modérée,919
+Combinaison +20% / -20%,kNN,Froide,Chaude,0
+Combinaison +20% / -20%,kNN,Modérée,Froide,794
+Combinaison +20% / -20%,kNN,Modérée,Modérée,7543
+Combinaison +20% / -20%,kNN,Modérée,Chaude,853
+Combinaison +20% / -20%,kNN,Chaude,Froide,0
+Combinaison +20% / -20%,kNN,Chaude,Modérée,968
+Combinaison +20% / -20%,kNN,Chaude,Chaude,6611
+Aucun,Random Forest,Froide,Froide,2248
+Aucun,Random Forest,Froide,Modérée,983
+Aucun,Random Forest,Froide,Chaude,0
+Aucun,Random Forest,Modérée,Froide,591
+Aucun,Random Forest,Modérée,Modérée,8408
+Aucun,Random Forest,Modérée,Chaude,191
+Aucun,Random Forest,Chaude,Froide,0
+Aucun,Random Forest,Chaude,Modérée,1221
+Aucun,Random Forest,Chaude,Chaude,6358
+Undersampling -20%,Random Forest,Froide,Froide,2256
+Undersampling -20%,Random Forest,Froide,Modérée,975
+Undersampling -20%,Random Forest,Froide,Chaude,0
+Undersampling -20%,Random Forest,Modérée,Froide,609
+Undersampling -20%,Random Forest,Modérée,Modérée,8390
+Undersampling -20%,Random Forest,Modérée,Chaude,191
+Undersampling -20%,Random Forest,Chaude,Froide,0
+Undersampling -20%,Random Forest,Chaude,Modérée,1217
+Undersampling -20%,Random Forest,Chaude,Chaude,6362
+SMOTE +20%,Random Forest,Froide,Froide,2212
+SMOTE +20%,Random Forest,Froide,Modérée,1019
+SMOTE +20%,Random Forest,Froide,Chaude,0
+SMOTE +20%,Random Forest,Modérée,Froide,599
+SMOTE +20%,Random Forest,Modérée,Modérée,8393
+SMOTE +20%,Random Forest,Modérée,Chaude,198
+SMOTE +20%,Random Forest,Chaude,Froide,0
+SMOTE +20%,Random Forest,Chaude,Modérée,1221
+SMOTE +20%,Random Forest,Chaude,Chaude,6358
+Combinaison +20% / -20%,Random Forest,Froide,Froide,2259
+Combinaison +20% / -20%,Random Forest,Froide,Modérée,972
+Combinaison +20% / -20%,Random Forest,Froide,Chaude,0
+Combinaison +20% / -20%,Random Forest,Modérée,Froide,616
+Combinaison +20% / -20%,Random Forest,Modérée,Modérée,8377
+Combinaison +20% / -20%,Random Forest,Modérée,Chaude,197
+Combinaison +20% / -20%,Random Forest,Chaude,Froide,0
+Combinaison +20% / -20%,Random Forest,Chaude,Modérée,1208
+Combinaison +20% / -20%,Random Forest,Chaude,Chaude,6371
+Aucun,SVM,Froide,Froide,2019
+Aucun,SVM,Froide,Modérée,1212
+Aucun,SVM,Froide,Chaude,0
+Aucun,SVM,Modérée,Froide,492
+Aucun,SVM,Modérée,Modérée,8397
+Aucun,SVM,Modérée,Chaude,301
+Aucun,SVM,Chaude,Froide,0
+Aucun,SVM,Chaude,Modérée,1793
+Aucun,SVM,Chaude,Chaude,5786
+Undersampling -20%,SVM,Froide,Froide,1821
+Undersampling -20%,SVM,Froide,Modérée,1410
+Undersampling -20%,SVM,Froide,Chaude,0
+Undersampling -20%,SVM,Modérée,Froide,384
+Undersampling -20%,SVM,Modérée,Modérée,8607
+Undersampling -20%,SVM,Modérée,Chaude,199
+Undersampling -20%,SVM,Chaude,Froide,0
+Undersampling -20%,SVM,Chaude,Modérée,2428
+Undersampling -20%,SVM,Chaude,Chaude,5151
+SMOTE +20%,SVM,Froide,Froide,1920
+SMOTE +20%,SVM,Froide,Modérée,1311
+SMOTE +20%,SVM,Froide,Chaude,0
+SMOTE +20%,SVM,Modérée,Froide,499
+SMOTE +20%,SVM,Modérée,Modérée,8401
+SMOTE +20%,SVM,Modérée,Chaude,290
+SMOTE +20%,SVM,Chaude,Froide,0
+SMOTE +20%,SVM,Chaude,Modérée,1635
+SMOTE +20%,SVM,Chaude,Chaude,5944
+Combinaison +20% / -20%,SVM,Froide,Froide,2229
+Combinaison +20% / -20%,SVM,Froide,Modérée,1002
+Combinaison +20% / -20%,SVM,Froide,Chaude,0
+Combinaison +20% / -20%,SVM,Modérée,Froide,793
+Combinaison +20% / -20%,SVM,Modérée,Modérée,8160
+Combinaison +20% / -20%,SVM,Modérée,Chaude,237
+Combinaison +20% / -20%,SVM,Chaude,Froide,0
+Combinaison +20% / -20%,SVM,Chaude,Modérée,1841
+Combinaison +20% / -20%,SVM,Chaude,Chaude,5738

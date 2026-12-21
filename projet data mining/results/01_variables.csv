@@ -1,0 +1,13 @@
+﻿,Variable demandée,Mesure,Source,Analyse
+t2m,2-meter temperature,Température à 2 m,K,°C
+d2m,2m dewpoint temperature,Point de rosée à 2 m,K,°C
+slhf,Surface latent heat flux,Flux de chaleur latente,J m**-2,W/m²
+ssr,Surface net solar radiation,Rayonnement solaire net,J m**-2,W/m²
+str,Surface net thermal radiation,Rayonnement thermique net,J m**-2,W/m²
+sshf,Surface sensible heat flux,Flux de chaleur sensible,J m**-2,W/m²
+ro,Runoff,Ruissellement,m,mm/j
+e,Total evaporation,Évaporation totale,m of water equivalent,mm/j
+u10,10m u-component of wind,Vent zonal à 10 m,m s**-1,m/s
+v10,10m v-component of wind,Vent méridien à 10 m,m s**-1,m/s
+sp,Surface pressure,Pression en surface,Pa,hPa
+tp,Total precipitation,Précipitations totales,m,mm/j

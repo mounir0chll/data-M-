@@ -1,0 +1,4 @@
+Feature redondante,Raison
+slhf,redondante avec e (|Spearman| = 1.000) ; |ρ| avec la cible 0.134 vs 0.134
+tp,redondante avec ro (|Spearman| = 0.980) ; |ρ| avec la cible 0.230 vs 0.232
+sshf,redondante avec ssr (|Spearman| = 0.956) ; |ρ| avec la cible 0.726 vs 0.818

@@ -1,0 +1,3 @@
+Modèle,F1 macro par défaut,F1 macro réglé,Gain moyen
+kNN,0.811 ± 0.007,0.837 ± 0.007,0.0254
+SVM,0.782 ± 0.016,0.842 ± 0.002,0.06

@@ -1,0 +1,33 @@
+{
+  "features": [
+    "d2m",
+    "slhf",
+    "ssr",
+    "str",
+    "sshf",
+    "ro",
+    "e",
+    "u10",
+    "v10",
+    "sp",
+    "tp",
+    "month",
+    "year",
+    "month_sin",
+    "month_cos",
+    "wind_speed"
+  ],
+  "class_names": [
+    "Froide",
+    "Modérée",
+    "Chaude"
+  ],
+  "edges": [
+    273.547607421875,
+    287.1119689941406,
+    300.6763610839844,
+    314.24072265625
+  ],
+  "validation_start": "2021-11-01 00:00:00",
+  "test_start": "2023-09-01 00:00:00"
+}
